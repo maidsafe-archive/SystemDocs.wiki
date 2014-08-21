@@ -10,7 +10,7 @@ Once installed, navigate to the project root folder in command prompt / terminal
 
 **Plugins**:
 
-    npm install gitbook-plugin-disqus gitbook-plugin-ga grunt-gitbook grunt-gh-pages grunt-contrib-clean
+    npm install
 
 That's it. Above modules should have got installed into the "node_modules" folder.
 
